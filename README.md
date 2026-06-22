@@ -9,8 +9,8 @@ from its dynamics. It is developed, where possible, directly from **Maxwell's
 original 1865 component-level field equations** rather than their modern
 vector reduction.
 
-This is early-stage theoretical work. Several core problems are open [see
-Status](https://github.com/Archmage-Dragon/Archmage-Dragon.github.io/tree/main#status). Critique is welcome and is the point.
+This is early-stage theoretical work. Several core problems are open see
+Status. Critique is welcome and is the point.
 
 ## The core idea
 
