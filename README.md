@@ -1,4 +1,3 @@
-# Archmage-Dragon.github.io
 # VGUFT — Vacuum-Gradient Unified Fluid Theory
 
 *A dynamical theory of the superfluid vacuum.*
