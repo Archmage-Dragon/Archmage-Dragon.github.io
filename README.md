@@ -11,7 +11,7 @@ original 1865 component-level field equations** rather than their modern
 vector reduction.
 
 This is early-stage theoretical work. Several core problems are open [see
-Status](https://github.com/Archmage-Dragon/Archmage-Dragon.github.io/edit/main/README.md#status). Critique is welcome and is the point.
+Status](https://github.com/Archmage-Dragon/Archmage-Dragon.github.io/tree/main#status). Critique is welcome and is the point.
 
 ## The core idea
 
