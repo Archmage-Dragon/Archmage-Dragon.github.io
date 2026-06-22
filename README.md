@@ -76,7 +76,7 @@ outcome.
 
 ## Author
 
-Developed by **Dr. Brett Michael Alexander** (Archmage-Dragon) [Facebook](https://www.facebook.com/brett.m.alexander) [Discord](https://discord.gg/xmjqr9GWRe).
+Developed by **Dr. Brett Michael Alexander** (Archmage-Dragon) [Facebook](https://www.facebook.com/brett.m.alexander) [Discord](https://discord.gg/tk4VP7mj6v).
 
 ## License
 
