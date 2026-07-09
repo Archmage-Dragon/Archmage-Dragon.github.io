@@ -1,4 +1,4 @@
-# VGUFT — Vacuum-Gradient Unified Fluid Theory
+# VGUFT — Vacuum Grand Unified Fluid Theory
 
 *A dynamical theory of the superfluid vacuum.*
 
@@ -9,12 +9,13 @@ from its dynamics. It is developed, where possible, directly from **Maxwell's
 original 1865 component-level field equations** rather than their modern
 vector reduction.
 
-This is early-stage theoretical work. Several core problems are open see
+This is early-stage theoretical work. Several core problems are open — see
 Status. Critique is welcome and is the point.
 
 ## The core idea
 
 | Substrate concept | Physical reading |
+| ----------------- | ---------------- |
 | Order parameter Φᴬ = √ρ·e^{iθ}·zᴬ | A condensate with amplitude (density), phase (flow), and internal spin texture |
 | Vortex-knot solitons | Particles as topological excitations of the substrate |
 | Hopf / linking invariant | Electric charge as a topological property of the texture |
@@ -175,3 +176,5 @@ official affiliation with the VGUFT project.
 ## Reservation of Rights
 
 All rights not expressly granted in this notice are reserved.
+
+This site is open source. [Improve this page](https://github.com/Archmage-Dragon/Archmage-Dragon.github.io/edit/main/README.md).
