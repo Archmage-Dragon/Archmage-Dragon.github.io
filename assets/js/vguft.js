@@ -119,7 +119,7 @@
       var fr = doc.createElement("iframe");
       fr.title = "Newsletter signup service"; fr.setAttribute("aria-hidden", "true"); fr.tabIndex = -1;
       fr.style.cssText = "position:absolute;width:1px;height:1px;border:0;left:-9999px;top:0";
-      var to = setTimeout(function () { relayReady = null; reject(new Error("relay timeout")); }, 20000);
+      var to = setTimeout(function () { relayReady = null; fr.remove(); reject(new Error("relay timeout")); }, 35000);
       addEventListener("message", function (e) {
         var d = e.data || {};
         if (!/googleusercontent\.com$|google\.com$/.test(new URL(e.origin).hostname)) return;
@@ -131,7 +131,7 @@
     });
     return relayReady;
   }
-  function signup(email, name) {
+  function signupOnce(email, name) {
     return getRelay().then(function (w) {
       return new Promise(function (resolve) {
         var id = "s" + (++seq); pending[id] = resolve;
@@ -139,6 +139,11 @@
         w.postMessage({ type: "vguft-signup", id: id, email: email, name: name || "" }, "*");
       });
     });
+  }
+  function signup(email, name) {
+    return signupOnce(email, name).then(function (r) {
+      return (r && (r.outcome === "saved" || r.outcome === "refused")) ? r : signupOnce(email, name);
+    }, function () { return signupOnce(email, name); });
   }
   var banner = $("sub-banner");
   function hideBanner(remember) {
@@ -149,6 +154,7 @@
     var msg = f.querySelector(".x-subform__msg"), btn = f.querySelector("button[type=submit]");
     var em = f.querySelector("input[type=email]"), nm = f.querySelector("input[name=name]");
     if (store.get("vguft-email") && !em.value) em.value = store.get("vguft-email");
+    em.addEventListener("focus", function () { getRelay().catch(function () {}); }, { once: true });
     function say(t, cls) { msg.textContent = t; msg.className = "x-subform__msg" + (cls ? " " + cls : ""); }
     f.addEventListener("submit", function (e) {
       e.preventDefault();
@@ -176,6 +182,10 @@
       };
       var onScroll = function () { var g = $("gravity"); if (g && g.getBoundingClientRect().top < innerHeight) show(); };
       addEventListener("scroll", onScroll, { passive: true });
+      var foot = $("subscribe");
+      if (foot && window.IntersectionObserver) new IntersectionObserver(function (en) {
+        if (en[0].isIntersecting && !banner.hidden) { banner.hidden = true; doc.body.classList.remove("x-has-banner"); }
+      }).observe(foot);
       setTimeout(show, 45000);
     }
   }
