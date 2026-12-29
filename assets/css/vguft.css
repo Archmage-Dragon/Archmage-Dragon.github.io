@@ -16,7 +16,7 @@ html { scroll-padding-top: 72px; }
 .x-top__link:hover { background: var(--hover-wash, rgba(255,255,255,.06)); }
 .x-top__sub { font-size: 14px; text-decoration: none; padding: 8px 14px; border-radius: 999px; background: var(--fill-primary, #cfe3ff); color: var(--fill-primary-on, #0b1630) !important; font-weight: 600; }
 .x-top .theme-btn { width: 40px; height: 40px; }
-@media (max-width: 640px) { .x-top__link { display: none; } .x-top__lbl { display: none; } .x-top__toc { max-width: 46vw; } }
+@media (max-width: 640px) { .x-top__link { display: none; } .x-top__cur { display: none; } }
 @media (max-width: 380px) { .x-top__sub { display: none; } }
 
 /* contents drawer */
@@ -128,7 +128,7 @@ html { scroll-padding-top: 72px; }
 .x-banner__t { flex: 1 1 100%; margin: 0 0 2px; font-size: 14.5px; }
 .x-banner__t span { color: var(--text-secondary); }
 .x-banner__skip { min-height: 46px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--stroke-primary, rgba(255,255,255,.22)); background: transparent; color: var(--text-primary); font: 500 14px var(--sans); cursor: pointer; }
-@media (min-width: 760px) { .x-banner__t { flex: 0 1 auto; margin: 0 8px 0 4px; } .x-banner__in input { flex: 1 1 220px; } }
+@media (min-width: 760px) { .x-banner__in input { flex: 1 1 260px; } }
 /* the old sound box sat bottom-right; keep it above the banner */
 body.x-has-banner .x-snd, body.x-has-banner #sndbox { bottom: 140px !important; }
 @media (min-width: 760px) { body.x-has-banner .x-snd, body.x-has-banner #sndbox { bottom: 96px !important; } }
