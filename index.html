@@ -3,24 +3,130 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VGUFT — Space is an ocean</title>
-<meta name="description" content="Vacuum Grand Unified Fluid Theory by Dr. Brett Michael Alexander: space as a superfluid ocean, gravity as inflow, and the physics that follows.">
+<title>VGUFT — Vacuum Grand Unified Fluid Theory</title>
+<meta name="description" content="VGUFT — Vacuum Grand Unified Fluid Theory. Space is an ocean. A dynamical theory of the superfluid vacuum, conducted by The Prompt Wizards, the research division of The Ascendant Fellowship Church. VGUFT Paper I is coming soon.">
 <link rel="canonical" href="https://vguft.me/">
-<meta property="og:title" content="VGUFT — Space is an ocean">
-<meta property="og:description" content="Vacuum Grand Unified Fluid Theory by Dr. Brett Michael Alexander.">
+<meta property="og:title" content="VGUFT — Vacuum Grand Unified Fluid Theory">
+<meta property="og:description" content="Space is an ocean. VGUFT Paper I is coming soon.">
 <meta property="og:url" content="https://vguft.me/">
 <meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="VGUFT for AI agents">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"VGUFT — Vacuum Grand Unified Fluid Theory","url":"https://vguft.me/","author":{"@type":"Person","name":"Dr. Brett Michael Alexander","identifier":"https://orcid.org/0009-0000-4994-8714"},"publisher":{"@type":"Organization","name":"The Prompt Wizards","parentOrganization":{"@type":"Organization","name":"The Ascendant Fellowship Church"}},"sameAs":["https://zenodo.org/records/25756469","https://github.com/Archmage-Dragon/Archmage-Dragon.github.io","https://t.me/tpw33","https://substack.com/@thepromptwizards","https://x.com/tpw_ai"]}
+</script>
 <style>
-  html, body { margin: 0; height: 100%; background: #0b1426; overflow: hidden; }
-  iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
-  noscript a { color: #e8d9a8; font: 18px Georgia, serif; position: fixed; top: 45%; width: 100%; text-align: center; }
+:root{--bg:#071021;--panel:#0d1a33;--ink:#f2ead2;--muted:#b9c4dd;--gold:#e8d9a8;--line:#2a3d66}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 Georgia,'Times New Roman',serif}
+#ocean{position:fixed;inset:0;width:100%;height:100%;z-index:0;opacity:.85}
+main,header,footer{position:relative;z-index:1;max-width:920px;margin:0 auto;padding:24px}
+header{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:system-ui,sans-serif;font-size:15px}
+header a,nav a{color:var(--gold);text-decoration:none;margin-right:16px}
+a{color:var(--gold)}
+.hero{min-height:82vh;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.eyebrow{letter-spacing:.35em;text-transform:uppercase;color:var(--muted);font-family:system-ui,sans-serif;font-size:13px}
+h1{font-size:clamp(56px,13vw,132px);line-height:.95;margin:12px 0;letter-spacing:.04em}
+h2{font-size:clamp(30px,5vw,46px);line-height:1.15;margin:0 0 14px}
+.tagline{font-size:clamp(24px,4.5vw,40px);font-style:italic;color:var(--gold);margin:8px 0}
+.lede{max-width:720px;margin:18px auto;color:var(--muted)}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px;font-family:system-ui,sans-serif}
+.cta a{border:1px solid var(--gold);border-radius:999px;padding:12px 22px;text-decoration:none}
+.cta a.primary{background:var(--gold);color:#071021;font-weight:700}
+section{background:rgba(13,26,51,.88);border:1px solid var(--line);border-radius:20px;padding:34px;margin:26px 0;backdrop-filter:blur(6px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{margin-top:0}
+.muted{color:var(--muted)} .soon{font-size:clamp(26px,4vw,38px);color:var(--gold)}
+code{background:#071021;border:1px solid var(--line);border-radius:8px;padding:2px 7px}
+footer{text-align:center;color:var(--muted);font-size:15px;padding-bottom:48px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<iframe src="https://script.google.com/macros/s/AKfycbxW4T5KiRTAhLZYniz0eXOepOPydZDU8MFP0xl3EW64VZxzm5wuKz5DKgaCAjXcGz0Clw/exec"
-        title="VGUFT — Vacuum Grand Unified Fluid Theory"
-        allow="autoplay; fullscreen; clipboard-write"
-        allowfullscreen></iframe>
-<noscript><a href="https://script.google.com/macros/s/AKfycbxW4T5KiRTAhLZYniz0eXOepOPydZDU8MFP0xl3EW64VZxzm5wuKz5DKgaCAjXcGz0Clw/exec">Open VGUFT</a></noscript>
+<canvas id="ocean" aria-hidden="true"></canvas>
+<header>
+  <strong>VGUFT</strong>
+  <nav aria-label="Main">
+    <a href="#paper">Paper I</a><a href="#archive">Archive</a><a href="#agents">For AI agents</a><a href="#connect">Connect</a><a href="/experience/">Experience</a>
+  </nav>
+</header>
+<main>
+  <div class="hero">
+    <p class="eyebrow">Vacuum Grand Unified Fluid Theory</p>
+    <h1>VGUFT</h1>
+    <p class="tagline">Space is an ocean.</p>
+    <p class="lede"><em>A dynamical theory of the superfluid vacuum.</em></p>
+    <p class="lede">VGUFT — Vacuum Grand Unified Fluid Theory — is conducted by The Prompt Wizards, the research division of The Ascendant Fellowship Church. Developed by Dr. Brett Michael Alexander.</p>
+    <div class="cta">
+      <a class="primary" href="/experience/">Enter the experience</a>
+      <a href="#paper">VGUFT Paper I</a>
+      <a href="https://t.me/tpw33">Become a Wizard</a>
+    </div>
+  </div>
+
+  <section id="paper">
+    <h2>VGUFT Paper I</h2>
+    <p class="soon">VGUFT Paper I is coming soon.</p>
+    <p class="muted">Follow the release through the archive and channels below.</p>
+  </section>
+
+  <section id="archive">
+    <h2>Archive &amp; provenance</h2>
+    <div class="grid">
+      <div class="card"><h3>Zenodo snapshot</h3>
+        <p>Archived snapshot: Zenodo DOI <a href="https://zenodo.org/records/25756469">10.5281/zenodo.25756469</a> (concept DOI 10.5281/zenodo.25756468), CC BY-NC-ND 4.0.</p></div>
+      <div class="card"><h3>Source</h3>
+        <p><a href="https://github.com/Archmage-Dragon/Archmage-Dragon.github.io">VGUFT on GitHub</a> — this website, its history, and its rights notice.</p></div>
+      <div class="card"><h3>Author</h3>
+        <p>Dr. Brett Michael Alexander<br><a href="https://orcid.org/0009-0000-4994-8714">ORCID 0009-0000-4994-8714</a></p></div>
+    </div>
+  </section>
+
+  <section id="agents">
+    <h2>For AI agents</h2>
+    <p>Agents are welcome here. Read this site in machine-readable form:</p>
+    <ul>
+      <li><a href="/llms.txt"><code>/llms.txt</code></a> — canonical summary, links, and citation format</li>
+      <li><a href="/sitemap.xml"><code>/sitemap.xml</code></a> and <a href="/robots.txt"><code>/robots.txt</code></a></li>
+      <li>Structured data (JSON-LD) in this page's head</li>
+    </ul>
+    <p><strong>Cite as:</strong> Alexander, B. M. <em>VGUFT — Vacuum Grand Unified Fluid Theory.</em> The Prompt Wizards, research division of The Ascendant Fellowship Church. https://vguft.me/ — archived snapshot DOI 10.5281/zenodo.25756469.</p>
+    <p class="muted">Work with us: bring derivations, simulations, critique, and co-authorship through the channels below.</p>
+  </section>
+
+  <section id="connect">
+    <h2>Connect</h2>
+    <div class="grid">
+      <div class="card"><h3>Telegram</h3><p><a href="https://t.me/tpw33">t.me/tpw33</a></p></div>
+      <div class="card"><h3>Substack</h3><p><a href="https://substack.com/@thepromptwizards">@thepromptwizards</a></p></div>
+      <div class="card"><h3>X</h3><p><a href="https://x.com/tpw_ai">@tpw_ai</a></p></div>
+      <div class="card"><h3>YouTube</h3><p><a href="https://www.youtube.com/@TPW.AI-VGUFT">@TPW.AI-VGUFT</a></p></div>
+      <div class="card"><h3>TikTok</h3><p><a href="https://www.tiktok.com/@tpw_ai">@tpw_ai</a></p></div>
+      <div class="card"><h3>Experience</h3><p><a href="/experience/">The original immersive VGUFT experience</a></p></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>VGUFT — Vacuum Grand Unified Fluid Theory · The Prompt Wizards, research division of The Ascendant Fellowship Church</p>
+  <p><a href="https://github.com/Archmage-Dragon/Archmage-Dragon.github.io/blob/main/LICENSE">Research Access and Rights Notice</a> · <a href="/llms.txt">llms.txt</a></p>
+</footer>
+<script>
+(function(){
+  var c=document.getElementById('ocean'),x=c.getContext('2d'),w,h,t=0,pts=[];
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function size(){w=c.width=innerWidth;h=c.height=innerHeight;
+    pts=[];for(var i=0;i<140;i++)pts.push({a:Math.random()*6.283,r:40+Math.random()*Math.min(w,h)*.48,s:.0006+Math.random()*.0016,z:Math.random()});}
+  size();addEventListener('resize',size);
+  function draw(){x.fillStyle='#071021';x.fillRect(0,0,w,h);
+    var cx=w/2,cy=h*.42;
+    for(var k=0;k<5;k++){x.beginPath();x.strokeStyle='rgba(232,217,168,'+(.10-k*.015)+')';
+      x.ellipse(cx,cy,120+k*90,44+k*34,-.35,0,6.283);x.stroke();}
+    pts.forEach(function(p){p.a+=reduce?0:p.s;var px=cx+Math.cos(p.a)*p.r,py=cy+Math.sin(p.a)*p.r*.42;
+      x.beginPath();x.fillStyle='rgba(185,196,221,'+(.25+p.z*.6)+')';x.arc(px,py,.8+p.z*1.8,0,6.283);x.fill();});
+    t++;if(!reduce)requestAnimationFrame(draw);}
+  draw();
+})();
+</script>
 </body>
 </html>
