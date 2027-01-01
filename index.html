@@ -122,7 +122,7 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding-bottom:48px}
       <li><a href="/sitemap.xml"><code>/sitemap.xml</code></a> and <a href="/robots.txt"><code>/robots.txt</code></a></li>
       <li>Structured data (JSON-LD) in this page's head</li>
     </ul>
-    <p><strong>Cite as:</strong> Dr. Brett Michael Alexander (2025). Vacuum Grand Unified Fluid Theory (VGUFT) (Version 1.0.0 (2026-12-28)). Zenodo. DOI: https://doi.org/10.5281/zenodo.25756469 · ORCID: https://orcid.org/0009-0000-4994-8714 Author ORCID: <a href="https://orcid.org/0009-0000-4994-8714">https://orcid.org/0009-0000-4994-8714</a></p>
+    <p><strong>Cite as:</strong> Dr. Brett Michael Alexander (2025). Vacuum Grand Unified Fluid Theory (VGUFT) (Version 1.0.0 (2026-12-28)). Zenodo. DOI: <a href="https://doi.org/10.5281/zenodo.25756469">https://doi.org/10.5281/zenodo.25756469</a> · ORCID: <a href="https://orcid.org/0009-0000-4994-8714">https://orcid.org/0009-0000-4994-8714</a></p>
     <p class="muted">Work with us: bring derivations, simulations, critique, and co-authorship through the channels below.</p>
   </section>
 
@@ -180,6 +180,7 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding-bottom:48px}
     fd.append('entry.1266344344','vguft.me gate');
     var jobs=[
       fetch('https://docs.google.com/forms/d/e/1FAIpQLSc4QYAXF6-DoXzVjZChRhQSqKpTw33nRZTYCUT8M2YWCkc2lw/formResponse',{method:'POST',mode:'no-cors',body:fd}),
+      fetch('https://subscribe-forms.beehiiv.com/d8908fbc-6b5c-43aa-974f-7359cbc7f3de',{method:'POST',mode:'no-cors',body:new URLSearchParams({email:email,full_name:name,utm_source:'vguft.me',utm_medium:'gate'})}),
       fetch('https://thepromptwizards.substack.com/api/v1/free',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({email:email,first_url:'https://vguft.me/',first_referrer:'',current_url:'https://vguft.me/',current_referrer:'',referral_code:'',source:'vguft_gate'})})
     ];
     Promise.allSettled(jobs).then(function(){
