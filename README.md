@@ -83,7 +83,7 @@ VGUFT — Vacuum Grand Unified Fluid Theory — is conducted by The Prompt Wizar
 
 Archived snapshot: Zenodo DOI 10.5281/zenodo.25756469 (concept DOI 10.5281/zenodo.25756468), CC BY-NC-ND 4.0.
 
-Paper I, “Electromagnetism and Gravitation from a Neutral Logarithmic Superfluid: Structural Obstructions, Effective Closures, and Observational Tests,” is in preparation for release. It has not been published yet.
+Paper I, “Electromagnetism and Gravitation from a Neutral Logarithmic Superfluid: Structural Obstructions, Effective Closures, and Observational Tests,” is coming soon.
 
 ## License
 
