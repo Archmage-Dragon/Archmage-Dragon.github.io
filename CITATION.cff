@@ -10,3 +10,4 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25756469
     description: "Archived vguft.me snapshot (concept DOI 10.5281/zenodo.25756468)"
+license: CC-BY-NC-ND-4.0

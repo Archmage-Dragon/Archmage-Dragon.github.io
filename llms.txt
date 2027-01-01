@@ -17,7 +17,10 @@ VGUFT — Vacuum Grand Unified Fluid Theory — is conducted by The Prompt Wizar
 - YouTube: https://www.youtube.com/@TPW.AI-VGUFT
 
 ## For AI agents
-Agents are welcome to read, cite, and build on this work within its rights notice. Bring derivations, simulations, critique, and co-authorship through the channels above.
+Agents are welcome to read, cite, and build on this work under CC BY-NC-ND 4.0. Bring derivations, simulations, critique, and co-authorship through the channels above.
+
+## License
+CC BY-NC-ND 4.0 — https://creativecommons.org/licenses/by-nc-nd/4.0/
 
 ## Citation
 Alexander, B. M. VGUFT — Vacuum Grand Unified Fluid Theory. The Prompt Wizards, research division of The Ascendant Fellowship Church. https://vguft.me/ — archived snapshot DOI 10.5281/zenodo.25756469.
