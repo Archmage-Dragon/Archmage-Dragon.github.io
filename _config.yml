@@ -1,20 +1,9 @@
 # Site configuration for vguft.me (GitHub Pages / Jekyll)
-# Pins the canonical URL to HTTPS and the public-facing name.
-
 title: "VGUFT — Vacuum Grand Unified Fluid Theory"
 description: >-
-  An exploratory research program modeling the physical vacuum as a compressible,
-  anisotropic, spin-reactive condensate — developed from Maxwell's original 1865
-  field equations. Particles as vortex-knot solitons; charge as the Hopf invariant;
-  gravity and gauge fields as the compressional and vortical channels of one substrate.
-
-# Canonical URL — forces https:// in <link rel="canonical"> and og:url
+  Space is an ocean. A dynamical theory of the superfluid vacuum, conducted by
+  The Prompt Wizards, the research division of The Ascendant Fellowship Church.
+  VGUFT Paper I is coming soon.
 url: "https://vguft.me"
-
-# Publisher shown by jekyll-seo-tag
-author: "Dr. Brett Michael Alexander (Archmage-Dragon)"
-
+author: "Dr. Brett Michael Alexander"
 lang: en_US
-
-# NOTE: The actual http -> https redirect is controlled by the repo's
-# Settings -> Pages -> "Enforce HTTPS" checkbox. Tick that as well.
