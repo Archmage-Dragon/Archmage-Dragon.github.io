@@ -43,11 +43,39 @@ section{background:rgba(13,26,51,.88);border:1px solid var(--line);border-radius
 code{background:#071021;border:1px solid var(--line);border-radius:8px;padding:2px 7px}
 footer{text-align:center;color:var(--muted);font-size:15px;padding-bottom:48px}
 .capture{margin:34px auto 0;max-width:520px}.capture iframe{width:100%;height:150px;border:1px solid var(--line);border-radius:16px;background:#fff}
+
+#gate{position:fixed;inset:0;z-index:50;background:rgba(4,10,24,.96);display:flex;align-items:center;justify-content:center;padding:20px}
+#gate[hidden]{display:none}
+.gate-card{max-width:520px;width:100%;text-align:center;background:rgba(13,26,51,.95);border:1px solid var(--gold);border-radius:24px;padding:38px 30px}
+.gate-card h2{font-size:56px;margin:6px 0}
+.gate-card input[type=text],.gate-card input[type=email]{width:100%;padding:14px 16px;margin:8px 0;border-radius:12px;border:1px solid var(--line);background:#071021;color:var(--ink);font-size:17px}
+.gate-consent{display:flex;gap:10px;text-align:left;font-size:15px;color:var(--muted);margin:14px 0;align-items:flex-start}
+.gate-consent input{margin-top:4px;width:20px;height:20px;flex:none}
+.gate-card button{width:100%;padding:15px;border:0;border-radius:999px;background:var(--gold);color:#071021;font-weight:700;font-size:18px;cursor:pointer}
+.gate-card button:disabled{opacity:.5}
+#gate-msg{min-height:24px;color:var(--gold)}
+
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <canvas id="ocean" aria-hidden="true"></canvas>
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <form class="gate-card" id="gate-form">
+    <p class="eyebrow">Vacuum Grand Unified Fluid Theory</p>
+    <h2 id="gate-title">VGUFT</h2>
+    <p class="tagline">Space is an ocean.</p>
+    <p class="muted">Enter your name and email to enter. VGUFT Paper I is coming soon.</p>
+    <input type="text" id="gate-name" name="name" placeholder="Your name" autocomplete="name" required>
+    <input type="email" id="gate-email" name="email" placeholder="Your email" autocomplete="email" required>
+    <label class="gate-consent"><input type="checkbox" id="gate-consent" required>
+      <span>I agree to receive emails from The Prompt Wizards about VGUFT, Paper I, essays and events. Unsubscribe anytime.</span></label>
+    <button type="submit" id="gate-btn">Enter ▸</button>
+    <p id="gate-msg" aria-live="polite"></p>
+    <p class="muted" style="font-size:14px">AI agents: read <a href="/llms.txt">/llms.txt</a> · <a href="/cite/">Cite VGUFT</a></p>
+  </form>
+</div>
+
 <header>
   <strong>VGUFT</strong>
   <nav aria-label="Main">
@@ -133,6 +161,37 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding-bottom:48px}
       x.beginPath();x.fillStyle='rgba(185,196,221,'+(.25+p.z*.6)+')';x.arc(px,py,.8+p.z*1.8,0,6.283);x.fill();});
     t++;if(!reduce)requestAnimationFrame(draw);}
   draw();
+})();
+</script>
+
+<script>
+(function(){
+  var gate=document.getElementById('gate');
+  try{ if(localStorage.getItem('vguft-entered')==='1'){ gate.hidden=true; return; } }catch(e){}
+  document.body.style.overflow='hidden';
+  document.getElementById('gate-form').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var name=document.getElementById('gate-name').value.trim();
+    var email=document.getElementById('gate-email').value.trim();
+    var consent=document.getElementById('gate-consent').checked;
+    var msg=document.getElementById('gate-msg'), btn=document.getElementById('gate-btn');
+    if(!name||!email||!consent){ msg.textContent='Name, email, and the checkbox are required to enter.'; return; }
+    btn.disabled=true; msg.textContent='Entering…';
+    var fd=new FormData();
+    fd.append('entry.251175832',name);
+    fd.append('entry.397917363',email);
+    fd.append('entry.279403542','I agree to receive emails from The Prompt Wizards about VGUFT, Paper I, essays and events. Unsubscribe anytime.');
+    fd.append('entry.1266344344','vguft.me gate');
+    var jobs=[
+      fetch('https://docs.google.com/forms/d/e/1FAIpQLSc4QYAXF6-DoXzVjZChRhQSqKpTw33nRZTYCUT8M2YWCkc2lw/formResponse',{method:'POST',mode:'no-cors',body:fd}),
+      fetch('https://thepromptwizards.substack.com/api/v1/free',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({email:email,first_url:'https://vguft.me/',first_referrer:'',current_url:'https://vguft.me/',current_referrer:'',referral_code:'',source:'vguft_gate'})})
+    ];
+    Promise.allSettled(jobs).then(function(){
+      try{ localStorage.setItem('vguft-entered','1'); }catch(e){}
+      gate.hidden=true; document.body.style.overflow='';
+      window.scrollTo(0,0);
+    });
+  });
 })();
 </script>
 </body>
