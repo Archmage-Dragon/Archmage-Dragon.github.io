@@ -23,4 +23,5 @@ Agents are welcome to read, cite, and build on this work under CC BY-NC-ND 4.0. 
 CC BY-NC-ND 4.0 — https://creativecommons.org/licenses/by-nc-nd/4.0/
 
 ## Citation
-Alexander, B. M. VGUFT — Vacuum Grand Unified Fluid Theory. The Prompt Wizards, research division of The Ascendant Fellowship Church. https://vguft.me/ — archived snapshot DOI 10.5281/zenodo.25756469.
+Alexander, B. M. (2025). Vacuum Grand Unified Fluid Theory (VGUFT) (Versions 1.0.0 (2026-12-28)). Zenodo. https://doi.org/10.5281/zenodo.25756469
+Author as published on Zenodo: Alexander, Brett Michael (Project leader). Author ORCID: https://orcid.org/0009-0000-4994-8714 — always cite with the ORCID link.
