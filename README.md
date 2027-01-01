@@ -77,7 +77,13 @@ outcome.
 
 ## Author
 
-Developed by **Dr. Brett Michael Alexander** (Archmage-Dragon) [Facebook](https://www.facebook.com/brett.m.alexander) [Discord](https://discord.gg/tk4VP7mj6v).
+VGUFT — Vacuum Grand Unified Fluid Theory — is conducted by The Prompt Wizards, the research division of The Ascendant Fellowship Church. Developed by Dr. Brett Michael Alexander.
+
+[Facebook](https://www.facebook.com/brett.m.alexander) [Discord](https://discord.gg/tk4VP7mj6v)
+
+Archived snapshot: Zenodo DOI 10.5281/zenodo.25756469 (concept DOI 10.5281/zenodo.25756468), CC BY-NC-ND 4.0.
+
+Paper I, “Electromagnetism and Gravitation from a Neutral Logarithmic Superfluid: Structural Obstructions, Effective Closures, and Observational Tests,” is in preparation for release. It has not been published yet.
 
 ## License
 
