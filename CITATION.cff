@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite VGUFT as below."
+title: "VGUFT — Vacuum Grand Unified Fluid Theory"
+authors:
+  - family-names: Alexander
+    given-names: Brett Michael
+    orcid: "https://orcid.org/0009-0000-4994-8714"
+url: "https://vguft.me/"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25756469
+    description: "Archived vguft.me snapshot (concept DOI 10.5281/zenodo.25756468)"
