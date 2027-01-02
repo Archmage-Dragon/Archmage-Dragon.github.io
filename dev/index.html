@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>VGUFT — Become a Wizard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>html,body{margin:0;height:100%;background:#020b16;color:#edf7ff;font-family:Manrope,system-ui,sans-serif;overflow:hidden}#bg{position:fixed;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.2s}#shade{position:fixed;inset:0;background:linear-gradient(90deg,rgba(2,11,22,.88),rgba(2,11,22,.25) 60%,rgba(2,11,22,.55))}main{position:relative;height:100dvh;display:flex;flex-direction:column;justify-content:center;padding:0 8vw;max-width:720px}h1{font-family:Marcellus,serif;font-weight:400;font-size:clamp(42px,8vw,76px);line-height:1.05;margin:0 0 14px}h1 em{color:#e9c67c;font-style:normal}p{color:#d6ecfa;font-size:17px;margin:0 0 28px}#bar{height:2px;background:rgba(237,247,255,.18);max-width:420px}#fill{height:100%;width:0;background:linear-gradient(90deg,#43e6c8,#e9c67c);transition:width .3s}#pct{margin-top:12px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#e9c67c}</style></head>
+<body><div id="bg"></div><div id="shade"></div><main><h1>Space is<br>an <em>ocean.</em></h1><p>Entering the Great Library…</p><div id="bar"><div id="fill"></div></div><div id="pct">Loading 0%</div></main>
+<script>
+(async()=>{
+ const files=["asset-00-380f24802d13.webp","asset-01-989883a512ea.mp4","asset-02-1c814f7647ea.webp","asset-03-4c8c9c35b7c3.webp","asset-04-14c296cc2500.webp","asset-05-39d46ff30b88.mp4","asset-06-1c298ea8dc2d.mp4","asset-07-74e0a71889b6.mp4","asset-08-75ef849a2ae2.mp4","asset-09-407e9b5428a9.mp4","asset-10-74da37ae4bd2.mp4","asset-11-344dd6ddc9cd.mp4","asset-12-c6b61cd39477.mp4","asset-13-ef6a73471672.mp4","asset-14-576cd2d04e8c.mp4","asset-15-8af0e4c4cbaf.mp4"];
+ const mime=f=>f.endsWith('.mp4')?'video/mp4':'image/webp';
+ let done=0;const urls={};
+ async function load(f){
+  const r=await fetch('assets/'+f+'.b64');if(!r.ok)throw new Error(f+' '+r.status);
+  const b64=(await r.text()).trim();
+  const bin=atob(b64),bytes=new Uint8Array(bin.length);
+  for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+  urls[f]=URL.createObjectURL(new Blob([bytes],{type:mime(f)}));
+  if(f===files[0]){const bg=document.getElementById('bg');bg.style.backgroundImage='url('+urls[f]+')';bg.style.opacity=1;}
+  done++;const p=Math.round(done/files.length*100);
+  document.getElementById('fill').style.width=p+'%';
+  document.getElementById('pct').textContent='Loading '+p+'%';
+ }
+ try{
+  const appP=fetch('app.txt').then(r=>{if(!r.ok)throw new Error('app '+r.status);return r.text();});
+  await Promise.all([appP,...files.map(load)]);
+  let html=await appP;
+  for(const f of files)html=html.split('__ASSET__'+f+'__').join(urls[f]);
+  document.open();document.write(html);document.close();
+ }catch(e){document.getElementById('pct').textContent='Load failed — tap to retry';document.body.onclick=()=>location.reload();}
+})();
+</script></body></html>

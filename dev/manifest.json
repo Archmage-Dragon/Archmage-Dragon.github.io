@@ -1,0 +1,98 @@
+[
+ {
+  "file": "asset-00-380f24802d13.webp",
+  "mime": "image/webp",
+  "b64len": 1143488,
+  "opt_bytes": 229830
+ },
+ {
+  "file": "asset-01-989883a512ea.mp4",
+  "mime": "application/octet-stream",
+  "b64len": 2664076,
+  "opt_bytes": 1119111
+ },
+ {
+  "file": "asset-02-1c814f7647ea.webp",
+  "mime": "image/webp",
+  "b64len": 1574416,
+  "opt_bytes": 337360
+ },
+ {
+  "file": "asset-03-4c8c9c35b7c3.webp",
+  "mime": "image/webp",
+  "b64len": 1588076,
+  "opt_bytes": 338042
+ },
+ {
+  "file": "asset-04-14c296cc2500.webp",
+  "mime": "image/webp",
+  "b64len": 1123160,
+  "opt_bytes": 210632
+ },
+ {
+  "file": "asset-05-39d46ff30b88.mp4",
+  "mime": "application/octet-stream",
+  "b64len": 2238196,
+  "opt_bytes": 1050277
+ },
+ {
+  "file": "asset-06-1c298ea8dc2d.mp4",
+  "mime": "application/octet-stream",
+  "b64len": 4548184,
+  "opt_bytes": 1530457
+ },
+ {
+  "file": "asset-07-74e0a71889b6.mp4",
+  "mime": "application/octet-stream",
+  "b64len": 2743872,
+  "opt_bytes": 1244857
+ },
+ {
+  "file": "asset-08-75ef849a2ae2.mp4",
+  "mime": "application/octet-stream",
+  "b64len": 2749532,
+  "opt_bytes": 1237030
+ },
+ {
+  "file": "asset-09-407e9b5428a9.mp4",
+  "mime": "application/octet-stream",
+  "b64len": 5359048,
+  "opt_bytes": 1747613
+ },
+ {
+  "file": "asset-10-74da37ae4bd2.mp4",
+  "mime": "application/octet-stream",
+  "b64len": 2920836,
+  "opt_bytes": 1358458
+ },
+ {
+  "file": "asset-11-344dd6ddc9cd.mp4",
+  "mime": "application/octet-stream",
+  "b64len": 2909888,
+  "opt_bytes": 1187251
+ },
+ {
+  "file": "asset-12-c6b61cd39477.mp4",
+  "mime": "application/octet-stream",
+  "b64len": 2332928,
+  "opt_bytes": 1111133
+ },
+ {
+  "file": "asset-13-ef6a73471672.mp4",
+  "mime": "application/octet-stream",
+  "b64len": 4265872,
+  "opt_bytes": 1838061
+ },
+ {
+  "file": "asset-14-576cd2d04e8c.mp4",
+  "mime": "application/octet-stream",
+  "b64len": 2489204,
+  "opt_bytes": 1114385
+ },
+ {
+  "file": "asset-15-8af0e4c4cbaf.mp4",
+  "mime": "application/octet-stream",
+  "b64len": 3116068,
+  "opt_bytes": 1243720
+ }
+]
