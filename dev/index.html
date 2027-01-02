@@ -23,6 +23,7 @@
 <section id="enter" class="hidden"><div class="card" style="text-align:center"><h1>Welcome to<br>the <em>Great Library.</em></h1><p>VGUFT Paper I is coming soon.</p><button class="big" id="enterBtn">Enter the Great Library</button></div></section>
 <section id="library" class="hidden"><div class="card"><h1>The <em>Great Library</em></h1><p>Space is an ocean.</p><p>VGUFT Paper I is coming soon.</p><p>VGUFT — Vacuum Grand Unified Fluid Theory — is conducted by The Prompt Wizards, the research division of The Ascendant Fellowship Church. Developed by Dr. Brett Michael Alexander.</p><p><a href="/cite/">Cite VGUFT</a> · <a href="/experience/">Experience</a> · <a href="/become-a-wizard/">Become a Wizard</a></p><p>CC BY-NC-ND 4.0</p></div></section>
 <script>
+window.VGUFT_GATE_ENDPOINT="https://vguft-public-relay.lordbrett10.workers.dev/relay/signup";
 const $=id=>document.getElementById(id);let done=false;
 function toGate(){if(done)return;done=true;$('soundGate').classList.add('hidden');$('film').pause();$('filmBg').pause();$('film').classList.add('hidden');$('filmBg').classList.add('hidden');$('skip').classList.add('hidden');$('sound').classList.add('hidden');$('gate').classList.remove('hidden');$('replay').classList.remove('hidden');playPersona()}
 (async()=>{let parts=[];for(let i=0;i<4;i++){let r=await fetch('assets/hero-'+i+'.b64');parts.push(await r.text());$('fill').style.width=((i+1)*25)+'%';$('pct').textContent='Loading '+((i+1)*25)+'%'}
