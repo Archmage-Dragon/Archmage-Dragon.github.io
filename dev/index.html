@@ -1,29 +1,24 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>VGUFT — Become a Wizard</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>VGUFT — Enter the Great Library</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
-<style>html,body{margin:0;height:100%;background:#020b16;color:#edf7ff;font-family:Manrope,system-ui,sans-serif;overflow:hidden}#bg{position:fixed;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.2s}#shade{position:fixed;inset:0;background:linear-gradient(90deg,rgba(2,11,22,.88),rgba(2,11,22,.25) 60%,rgba(2,11,22,.55))}main{position:relative;height:100dvh;display:flex;flex-direction:column;justify-content:center;padding:0 8vw;max-width:720px}h1{font-family:Marcellus,serif;font-weight:400;font-size:clamp(42px,8vw,76px);line-height:1.05;margin:0 0 14px}h1 em{color:#e9c67c;font-style:normal}p{color:#d6ecfa;font-size:17px;margin:0 0 28px}#bar{height:2px;background:rgba(237,247,255,.18);max-width:420px}#fill{height:100%;width:0;background:linear-gradient(90deg,#43e6c8,#e9c67c);transition:width .3s}#pct{margin-top:12px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#e9c67c}</style></head>
-<body><div id="bg"></div><div id="shade"></div><main><h1>Space is<br>an <em>ocean.</em></h1><p>Entering the Great Library…</p><div id="bar"><div id="fill"></div></div><div id="pct">Loading 0%</div></main>
+<style>*{box-sizing:border-box}html,body{margin:0;height:100%;background:#020b16;color:#edf7ff;font-family:Manrope,system-ui,sans-serif;overflow:hidden}video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;background:#020b16}.hidden{display:none!important}#load{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 8vw;background:linear-gradient(90deg,rgba(2,11,22,.9),rgba(2,11,22,.3))}h1{font-family:Marcellus,serif;font-weight:400;font-size:clamp(42px,8vw,76px);line-height:1.05;margin:0 0 14px}h1 em{color:#e9c67c;font-style:normal}#bar{height:2px;background:rgba(237,247,255,.18);max-width:420px}#fill{height:100%;width:0;background:linear-gradient(90deg,#43e6c8,#e9c67c)}button{font:inherit;cursor:pointer}.ctl{position:fixed;bottom:22px;z-index:5;background:rgba(3,16,31,.75);color:#f6dfa8;border:1px solid #e9c67c;padding:10px 18px;border-radius:999px}#skip{right:22px}#sound{left:22px}section{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(ellipse at 70% 30%,#0a2a44,#020b16 70%)}.card{width:min(520px,100%);background:rgba(3,16,31,.82);border:1px solid rgba(233,198,124,.55);padding:34px;backdrop-filter:blur(8px)}label{display:block;margin:16px 0 6px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#e9c67c}input[type=text],input[type=email]{width:100%;padding:14px;font-size:17px;background:#edf7ff;border:0;border-radius:4px}.consent{display:flex;gap:10px;margin:20px 0;font-size:14px;line-height:1.5;color:#d6ecfa}.big{width:100%;padding:18px;font-family:Marcellus,serif;font-size:26px;background:#e9c67c;color:#03101f;border:0;border-radius:4px}.big:hover{background:#f6dfa8}p{color:#d6ecfa;line-height:1.6}a{color:#e9c67c}</style></head><body>
+<div id="load"><h1>Space is<br>an <em>ocean.</em></h1><p>Entering the Great Library…</p><div id="bar"><div id="fill"></div></div><p id="pct">Loading 0%</p></div>
+<video id="film" class="hidden" autoplay muted playsinline preload="auto"></video>
+<button id="sound" class="ctl hidden">Sound on</button><button id="skip" class="ctl hidden">Skip ›</button>
+<section id="gate" class="hidden"><form class="card" id="form"><h1 style="font-size:40px">State your name, <em>Seeker.</em></h1>
+<label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" required>
+<label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
+<div class="consent"><input id="consent" type="checkbox" required><span>I agree to be contacted about The Ascendant Fellowship Church, The Prompt Wizards, and VGUFT. Unsubscribe anytime.</span></div>
+<button class="big" type="submit">Register</button><p style="font-size:13px">Preview — registration wiring is being connected.</p></form></section>
+<section id="enter" class="hidden"><div class="card" style="text-align:center"><h1>Welcome to<br>the <em>Great Library.</em></h1><p>VGUFT Paper I is coming soon.</p><button class="big" id="enterBtn">Enter the Great Library</button></div></section>
+<section id="library" class="hidden"><div class="card"><h1>The <em>Great Library</em></h1><p>Space is an ocean.</p><p>VGUFT Paper I is coming soon.</p><p>VGUFT — Vacuum Grand Unified Fluid Theory — is conducted by The Prompt Wizards, the research division of The Ascendant Fellowship Church. Developed by Dr. Brett Michael Alexander.</p><p><a href="/cite/">Cite VGUFT</a> · <a href="/experience/">Experience</a> · <a href="/become-a-wizard/">Become a Wizard</a></p><p>CC BY-NC-ND 4.0</p></div></section>
 <script>
-(async()=>{
- const files=["asset-00-380f24802d13.webp","asset-01-989883a512ea.mp4","asset-02-1c814f7647ea.webp","asset-03-4c8c9c35b7c3.webp","asset-04-14c296cc2500.webp","asset-05-39d46ff30b88.mp4","asset-06-1c298ea8dc2d.mp4","asset-07-74e0a71889b6.mp4","asset-08-75ef849a2ae2.mp4","asset-09-407e9b5428a9.mp4","asset-10-74da37ae4bd2.mp4","asset-11-344dd6ddc9cd.mp4","asset-12-c6b61cd39477.mp4","asset-13-ef6a73471672.mp4","asset-14-576cd2d04e8c.mp4","asset-15-8af0e4c4cbaf.mp4"];
- const mime=f=>f.endsWith('.mp4')?'video/mp4':'image/webp';
- let done=0;const urls={};
- async function load(f){
-  const r=await fetch('assets/'+f+'.b64');if(!r.ok)throw new Error(f+' '+r.status);
-  const b64=(await r.text()).trim();
-  const bin=atob(b64),bytes=new Uint8Array(bin.length);
-  for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
-  urls[f]=URL.createObjectURL(new Blob([bytes],{type:mime(f)}));
-  if(f===files[0]){const bg=document.getElementById('bg');bg.style.backgroundImage='url('+urls[f]+')';bg.style.opacity=1;}
-  done++;const p=Math.round(done/files.length*100);
-  document.getElementById('fill').style.width=p+'%';
-  document.getElementById('pct').textContent='Loading '+p+'%';
- }
- try{
-  const appP=fetch('app.txt').then(r=>{if(!r.ok)throw new Error('app '+r.status);return r.text();});
-  await Promise.all([appP,...files.map(load)]);
-  let html=await appP;
-  for(const f of files)html=html.split('__ASSET__'+f+'__').join(urls[f]);
-  document.open();document.write(html);document.close();
- }catch(e){document.getElementById('pct').textContent='Load failed — tap to retry';document.body.onclick=()=>location.reload();}
-})();
+const $=id=>document.getElementById(id);let done=false;
+function toGate(){if(done)return;done=true;$('film').pause();$('film').classList.add('hidden');$('skip').classList.add('hidden');$('sound').classList.add('hidden');$('gate').classList.remove('hidden');$('name').focus()}
+(async()=>{let parts=[];for(let i=0;i<4;i++){let r=await fetch('assets/hero-'+i+'.b64');parts.push(await r.text());$('fill').style.width=((i+1)*25)+'%';$('pct').textContent='Loading '+((i+1)*25)+'%'}
+let bin=atob(parts.join(''));let bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+$('film').src=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}));$('load').classList.add('hidden');$('film').classList.remove('hidden');$('skip').classList.remove('hidden');$('sound').classList.remove('hidden');$('film').play().catch(()=>{})})();
+$('film').addEventListener('ended',toGate);$('skip').onclick=toGate;$('film').onclick=toGate;
+$('sound').onclick=e=>{e.stopPropagation();let v=$('film');v.muted=!v.muted;$('sound').textContent=v.muted?'Sound on':'Sound off'};
+$('form').onsubmit=e=>{e.preventDefault();$('gate').classList.add('hidden');$('enter').classList.remove('hidden')};
+$('enterBtn').onclick=()=>{$('enter').classList.add('hidden');$('library').classList.remove('hidden')};
 </script></body></html>
